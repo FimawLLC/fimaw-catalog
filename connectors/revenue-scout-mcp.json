@@ -1,0 +1,15 @@
+{
+  "slug": "revenue-scout-mcp",
+  "type": "connector",
+  "name": "Revenue Scout",
+  "description": "Review sales leads from public social posts, read the original conversations, and prepare reply drafts.",
+  "version": "1.1.0",
+  "source": "https://github.com/akii-technologies/revenue-scout-plugins",
+  "url": "https://revenuescout.ai/api/mcp",
+  "authType": "apikey",
+  "tags": [
+    "mcp",
+    "sales",
+    "prospecting"
+  ]
+}
